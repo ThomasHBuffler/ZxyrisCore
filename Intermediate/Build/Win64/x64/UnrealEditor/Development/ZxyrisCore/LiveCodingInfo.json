@@ -1,0 +1,8 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.ZxyrisCore.cpp.obj": [
+			"ZxyrisCore.cpp.obj"
+		]
+	}
+}

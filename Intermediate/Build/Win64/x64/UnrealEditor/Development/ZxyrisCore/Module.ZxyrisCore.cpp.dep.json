@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "b:\\githubnew\\lyramodularized\\plugins\\zxyriscore\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\zxyriscore\\module.zxyriscore.cpp",
+        "ProvidedModule": "",
+        "PCH": "b:\\githubnew\\lyramodularized\\intermediate\\build\\win64\\x64\\lyraeditor\\development\\engine\\sharedpch.engine.cpp20.h.pch",
+        "Includes": [
+            "b:\\githubnew\\lyramodularized\\plugins\\zxyriscore\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\zxyriscore\\definitions.zxyriscore.h",
+            "b:\\githubnew\\lyramodularized\\plugins\\zxyriscore\\source\\zxyriscore\\private\\zxyriscore.cpp",
+            "b:\\githubnew\\lyramodularized\\plugins\\zxyriscore\\source\\zxyriscore\\public\\zxyriscore.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
